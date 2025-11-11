@@ -1,0 +1,4 @@
+-- Gold models for:
+-- - fct_campaign_performance
+-- - fct_funnel
+-- - ltv_by_campaign

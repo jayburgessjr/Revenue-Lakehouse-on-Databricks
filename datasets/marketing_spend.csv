@@ -1,0 +1,4 @@
+source,campaign_id,campaign_name,channel,spend_amount,spend_date
+google_ads,C1,Brand Search,search,500,2025-01-01
+google_ads,C2,Non-Brand,search,300,2025-01-01
+meta_ads,C3,Prospecting,paid_social,400,2025-01-01

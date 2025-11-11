@@ -1,0 +1,4 @@
+order_id,customer_id,order_value,order_ts,channel,utm_campaign
+O1,U3,120,2025-01-02T10:00:00Z,paid_social,C3
+O2,U1,80,2025-01-03T09:00:00Z,search,C1
+O3,U3,200,2025-01-05T12:00:00Z,paid_social,C3

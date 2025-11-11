@@ -1,0 +1,4 @@
+session_id,user_id,utm_campaign,pageviews,event_ts
+S1,U1,C1,4,2025-01-01T10:01:00Z
+S2,U2,C2,3,2025-01-01T10:05:00Z
+S3,U3,C3,5,2025-01-01T11:15:00Z

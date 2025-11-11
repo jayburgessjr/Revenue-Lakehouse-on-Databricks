@@ -1,0 +1,4 @@
+lead_id,email,stage,utm_campaign,created_at
+L1,u1@example.com,Opportunity,C1,2025-01-01T10:10:00Z
+L2,u2@example.com,Lead,C2,2025-01-01T10:20:00Z
+L3,u3@example.com,Customer,C3,2025-01-01T11:30:00Z
